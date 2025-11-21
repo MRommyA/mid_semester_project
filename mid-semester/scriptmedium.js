@@ -167,10 +167,10 @@ $(document).ready(function(){
             if (jawaban == ans){
                 row.appendChild(document.createTextNode('benar!'));
                 score++;
-                document.getElementById('score').textContent = `Score: ${score}/20`;
+                document.getElementById('score').textContent = `Score: ${score}/30`;
             }else{
                 row.appendChild(document.createTextNode('salah!'));
-                document.getElementById('score').textContent = `Score: ${score}/20`;
+                document.getElementById('score').textContent = `Score: ${score}/30`;
             }
             input.setAttribute('readOnly', 'true');
             
@@ -189,7 +189,7 @@ $(document).ready(function(){
             row_2.appendChild(td2_2);
             row_2.appendChild(td3_2);
             row_2.appendChild(td4_2);
-            row.inserAdjacentElement('afterend', row_2);
+            row.insertAdjacentElement('afterend', row_2);
         });
     };
 
