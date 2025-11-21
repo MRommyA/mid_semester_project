@@ -1,5 +1,7 @@
 $(document).ready(function(){
 
+    var score = 0;
+
     function randomNum(min, max){
         return Math.floor(Math.random() * (max - min + 1)) + min;
     }
@@ -16,7 +18,7 @@ $(document).ready(function(){
         heading.colSpan = '5';
         tr.appendChild(heading);
         tabel.appendChild(tr);
-        for(let i = 1; i <= 15; i++){
+        for(let i = 1; i <= 20; i++){
             let operator = ['+', '-', '×', '÷'];
             var op1 = randomNum(0, 3);
             var operator1 = operator[op1];
@@ -29,7 +31,47 @@ $(document).ready(function(){
             operator.splice(op3, 1);
             var operator4 = operator[0];
 
-            
+            if(operator1 == '÷'){
+                var number6 = randomNum(2, 100);
+                var number2 = randomNum(2, 100);
+                var number1 = number6 * number2;
+                var number3 = randomNum(2, 100);
+                var number4 = randomNum(2, 100);
+                var number5 = randomNum(2, 100);
+                var ans = `${number6} ${operator2} ${number3} ${operator3} ${number4} ${operator4} ${number5}`;
+                ans = ans.replace(/÷/g, '/').replace(/×/g, '*');
+                ans = eval(ans);
+            }else if(operator2 == '÷'){
+                var number6 = randomNum(2, 100);
+                var number3 = randomNum(2, 100);
+                var number2 = number6 * number3;
+                var number1 = randomNum(2, 100);
+                var number4 = randomNum(2, 100);
+                var number5 = randomNum(2, 100);
+                var ans = `${number1} ${operator1} ${number6} ${operator3} ${number4} ${operator4} ${number5}`;
+                ans = ans.replace(/÷/g, '/').replace(/×/g, '*');
+                ans = eval(ans);
+            }else if(operator3 == '÷'){
+                var number6 = randomNum(2, 100);
+                var number4 = randomNum(2, 100);
+                var number3 = number6 * number4;
+                var number1 = randomNum(2, 100);
+                var number2 = randomNum(2, 100);
+                var number5 = randomNum(2, 100);
+                var ans = `${number1} ${operator1} ${number2} ${operator2} ${number6} ${operator4} ${number5}`;
+                ans = ans.replace(/÷/g, '/').replace(/×/g, '*');
+                ans = eval(ans);
+            }else if(operator4 == '÷'){
+                var number6 = randomNum(2, 100);
+                var number5 = randomNum(2, 100);
+                var number4 = number6 * number5;
+                var number1 = randomNum(2, 100);
+                var number2 = randomNum(2, 100);
+                var number3 = randomNum(2, 100);
+                var ans = `${number1} ${operator1} ${number2} ${operator2} ${number3} ${operator3} ${number6}`;
+                ans = ans.replace(/÷/g, '/').replace(/×/g, '*');
+                ans = eval(ans);
+            }
 
             let soal = `${number1} ${operator1} ${number2} ${operator2} ${number3} ${operator3} ${number4} ${operator4} ${number5}`;
         
@@ -75,8 +117,11 @@ $(document).ready(function(){
             row.removeChild(row.lastElementChild);
             if (jawaban == ans){
                 row.appendChild(document.createTextNode('benar!'));
+                score++;
+                document.getElementById('score').textContent = `Score: ${score}/20`;
             }else{
                 row.appendChild(document.createTextNode('salah!'));
+                document.getElementById('score').textContent = `Score: ${score}/20`;
             }
             input.setAttribute('readOnly', 'true');
             
@@ -94,8 +139,10 @@ $(document).ready(function(){
             row_2.appendChild(td1_2);
             row_2.appendChild(td2_2);
             row_2.appendChild(td3_2);
-            row.inserAdjacentElement('afterend', row_2);
+            row_2.appendChild(td4_2);
+            row.insertAdjacentElement('afterend', row_2);
         });
     };
 
+    soalHard();
 });
