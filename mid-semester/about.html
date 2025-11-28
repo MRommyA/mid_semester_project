@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us</title>
+<link rel="icon" type="image/png" href="assets/logo.png">
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Times New Roman", serif;
+        background: #0C0E1D;
+        color: white;
+    }
+
+    .hero {
+        height: 200px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        background: linear-gradient(135deg, #0C0E1D, #211F36, #616083);
+        background-size: 200% 200%;
+        animation: gradientMove 8s ease infinite;
+    }
+
+    @keyframes gradientMove {
+        0% {background-position: 0% 50%;}
+        50% {background-position: 100% 50%;}
+        100% {background-position: 0% 50%;}
+    }
+
+    .hero h1 {
+        font-size: 3.5rem;
+        letter-spacing: 2px;
+        text-shadow: 0 0 18px #FF81FF;
+    }
+
+    .section {
+        max-width: 1200px;
+        margin: auto;
+        padding: 25px;
+    }
+
+    .page-title {
+        text-align: center;
+        font-size: 2.8rem;
+        color: #FF81FF;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        text-shadow: 0 0 10px #FF81FF;
+    }
+
+    .divider {
+        width: 140px;
+        height: 4px;
+        background: #51FAAA;
+        border-radius: 10px;
+        margin: 0 auto 30px auto;
+    }
+
+    .team-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 40px;
+        margin-top: 50px;
+    }
+
+    .card {
+        background: rgba(33, 31, 54, 0.55);
+        backdrop-filter: blur(10px);
+        border-radius: 22px;
+        text-align: center;
+        padding: 40px 30px;
+        border: 2px solid rgba(255,255,255,0.12);
+        transition: 0.3s;
+        box-shadow: 0 0 35px rgba(0,0,0,0.45);
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+        border-color: #FF81FF;
+        box-shadow: 0 0 35px #FF81FF;
+    }
+
+    .profile-img {
+        width: 130px;
+        height: 130px;
+        border-radius: 50%;
+        background: #616083;
+        margin: auto;
+        border: 3px solid #FF81FF;
+        margin-bottom: 18px;
+        overflow: hidden;
+    }
+
+    .profile-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+        color: #FF81FF;
+        margin-bottom: 5px;
+    }
+
+    p.role {
+        color: #51FAAA;
+        margin-bottom: 12px;
+        font-size: 1.1rem;
+        font-weight: bold;
+    }
+
+    .npm {
+        font-size: 15px;
+        opacity: 0.85;
+        margin-bottom: 18px;
+    }
+
+    .card p {
+        font-size: 1.05rem;
+        line-height: 1.6;
+    }
+
+    #jobdesk {
+        color: #51FAAA;
+        margin-bottom: 12px;
+        font-size: 35px;
+        font-weight: bold;
+    }
+
+    nav {
+    width: 50px;
+    margin: 15px auto;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+
+    background: rgba(25, 26, 70, 0.6);
+    backdrop-filter: blur(15px);
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.home {
+    display: flex;
+    gap: 40px;
+}
+
+.home a {
+    color: #d9d9ff;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.home a:hover {
+    color: white;
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+    <h1>Meet Our Developer Team</h1>
+</div>
+
+<nav>
+    <div class="home">
+        <a href="home.html">Home</a>
+    </div>
+    </nav>
+
+<div class="section">
+
+    <div class="page-title">About Us</div>
+    <div class="divider"></div>
+
+    <p style="font-size: 18px; text-align:center; max-width:900px; margin:auto; line-height:1.7;">
+        Kami adalah sekelompok kreator yang percaya bahwa teknologi dan seni dapat berjalan berdampingan. Setiap proyek yang kami buat selalu berangkat dari keinginan untuk menghadirkan pengalaman yang indah, ringan, dan bermakna bagi para pengguna. Bagi kami, sebuah karya digital bukan hanya tentang fungsi, tetapi tentang rasa—rasa nyaman saat digunakan, rasa puas saat melihat tampilannya, dan rasa terhubung dengan ide yang ada di baliknya.
+    </p>
+
+    <div class="team-grid">
+
+        <!-- TEAM MEMBER 1 -->
+        <div class="card">
+            <div class="profile-img">
+                <img src="assets/rommy.jpg" alt="Rommy">
+            </div>
+            <h2>M. Rommy Arianugraha</h2>
+            <p class="npm">NPM: 5520124014</p>
+            <p id="jobdesk">BackEnd</p>
+        </div>
+
+        <!-- TEAM MEMBER 2 -->
+        <div class="card">
+            <div class="profile-img">
+                <img src="assets/aziz.jpg" alt="Aziz">
+            </div>
+            <h2>Aziz Arbiansyah</h2>
+            <p class="npm">NPM: 5520124004</p>
+            <p id="jobdesk">FrontMan</p>
+        </div>
+
+        <!-- TEAM MEMBER 3 -->
+        <div class="card">
+            <div class="profile-img">
+                <img src="assets/sultan.jpg" alt="Sultan">
+            </div>
+            <h2>Sultan Reyhan M</h2>
+            <p class="npm">NPM: 5520121077</p>
+            <p id="jobdesk">FrontEnd</p>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

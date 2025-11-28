@@ -1,3 +1,4 @@
+
 $(document).ready(function(){
     
     var score = 0;
@@ -7,14 +8,25 @@ $(document).ready(function(){
     }
 
     function soalSum (){
+        var table_soal = document.getElementById("tabel_soal");
+        var tabel = document.createElement('table');
+        tabel.id = "sum";
+
+        var tr = document.createElement('tr');
+        var heading = document.createElement('th');
+        heading.id = 'penjumlahan';
+        heading.textContent = 'Penjumlahan';
+        heading.colSpan = '5';
+        tr.appendChild(heading);
+        tabel.appendChild(tr);
+
+
         for(let i = 1; i <= 5; i++){
-            let table_soal = document.getElementById("tabel_soal");
             var number1 = randomNum(1, 50);
             var number2 = randomNum(2, 50);
             var ans = number1 + number2;
             let soal = `${number1} + ${number2}`;
         
-            let tabel = document.createElement('table');
             let row = document.createElement('tr');
             let td = document.createElement('td');
             td.textContent = `${i}.`;
@@ -30,6 +42,7 @@ $(document).ready(function(){
             let td4 = document.createElement('td');
             let btn = document.createElement('button');
             btn.textContent = 'Submit';
+            btn.id = 'btn';
             td4.appendChild(btn);
             let row_2 = document.createElement('tr');
             let tdt = document.createElement('td');
@@ -45,14 +58,24 @@ $(document).ready(function(){
             tabel.appendChild(row_2);
             table_soal.appendChild(tabel);
             
-            checkAns(tabel, soal, btn, input, row, ans, row_2);
+            checkAns(soal, btn, input, row, ans, row_2);
 
         }
     }
 
-    function soalSubtract (){
+    function soalSubstract (){
+        var table_soal = document.getElementById("tabel_soal");
+        var tabel = document.createElement('table');
+        tabel.id = "sub";
+
+        var tr = document.createElement('tr');
+        var heading = document.createElement('th');
+        heading.id = 'pengurangan';
+        heading.textContent = 'Pengurangan';
+        heading.colSpan = '5';
+        tr.appendChild(heading);
+        tabel.appendChild(tr);
         for(let i = 6; i <= 10; i++){
-            let table_soal = document.getElementById("tabel_soal");
             var number1 = randomNum(2, 100);
             do{
                 var number2 = randomNum(1, 99);
@@ -60,7 +83,6 @@ $(document).ready(function(){
             var ans = number1 - number2;
             let soal = `${number1} - ${number2}`;
         
-            let tabel = document.createElement('table');
             let row = document.createElement('tr');
             let td = document.createElement('td');
             td.textContent = `${i}.`;
@@ -76,6 +98,7 @@ $(document).ready(function(){
             let td4 = document.createElement('td');
             let btn = document.createElement('button');
             btn.textContent = 'Submit';
+            btn.id = 'btn';
             td4.appendChild(btn);
             let row_2 = document.createElement('tr');
             let tdt = document.createElement('td');
@@ -91,20 +114,29 @@ $(document).ready(function(){
             tabel.appendChild(row_2);
             table_soal.appendChild(tabel);
             
-            checkAns(tabel, soal, btn, input, row, ans, row_2);
+            checkAns(soal, btn, input, row, ans, row_2);
             
         }
     }
 
     function soalMultiply (){
+        var table_soal = document.getElementById("tabel_soal");
+        var tabel = document.createElement('table');
+        tabel.id = "mult";
+
+        var tr = document.createElement('tr');
+        var heading = document.createElement('th');
+        heading.id = 'perkalian';
+        heading.textContent = 'Perkalian';
+        heading.colSpan = '5';
+        tr.appendChild(heading);
+        tabel.appendChild(tr);
         for(let i = 11; i <= 15; i++){
-            let table_soal = document.getElementById("tabel_soal");
             var number1 = randomNum(1, 10);
             var number2 = randomNum(2, 10);
             var ans = number1 * number2;
             let soal = `${number1} × ${number2}`;
         
-            let tabel = document.createElement('table');
             let row = document.createElement('tr');
             let td = document.createElement('td');
             td.textContent = `${i}.`;
@@ -120,6 +152,7 @@ $(document).ready(function(){
             let td4 = document.createElement('td');
             let btn = document.createElement('button');
             btn.textContent = 'Submit';
+            btn.id = 'btn';
             td4.appendChild(btn);
             let row_2 = document.createElement('tr');
             let tdt = document.createElement('td');
@@ -135,20 +168,29 @@ $(document).ready(function(){
             tabel.appendChild(row_2);
             table_soal.appendChild(tabel);
             
-            checkAns(tabel, soal, btn, input, row, ans, row_2);
+            checkAns(soal, btn, input, row, ans, row_2);
 
         }
     }
 
     function soalDivide (){
+        var table_soal = document.getElementById("tabel_soal");
+        var tabel = document.createElement('table');
+        tabel.id = "div";
+
+        var tr = document.createElement('tr');
+        var heading = document.createElement('th');
+        heading.id = 'pembagian';
+        heading.textContent = 'Pembagian';
+        heading.colSpan = '5';
+        tr.appendChild(heading);
+        tabel.appendChild(tr);
         for(let i = 16; i <= 20; i++){
-            let table_soal = document.getElementById("tabel_soal");
             var ans = randomNum(2, 10);
             var number2 = randomNum(2, 10);
             var number1 = ans * number2;
             let soal = `${number1} ÷ ${number2}`;
         
-            let tabel = document.createElement('table');
             let row = document.createElement('tr');
             let td = document.createElement('td');
             td.textContent = `${i}.`;
@@ -164,6 +206,7 @@ $(document).ready(function(){
             let td4 = document.createElement('td');
             let btn = document.createElement('button');
             btn.textContent = 'Submit';
+            btn.id = 'btn';
             td4.appendChild(btn);
             let row_2 = document.createElement('tr');
             let tdt = document.createElement('td');
@@ -179,22 +222,23 @@ $(document).ready(function(){
             tabel.appendChild(row_2);
             table_soal.appendChild(tabel);
             
-            checkAns(tabel, soal, btn, input, row, ans, row_2);
+            checkAns(soal, btn, input, row, ans, row_2);
 
         }
     }
 
-    function checkAns(tabel, soal, btn, input, row, ans, row_2){
+    function checkAns(soal, btn, input, row, ans, row_2){
         btn.addEventListener('click', function(){
             let jawaban = input.value;
             row_2.removeChild(row_2.lastElementChild);
             row.removeChild(row.lastElementChild);
             if (jawaban == ans){
-                row.appendChild(document.createTextNode('benar!'));
+                row.appendChild(document.createTextNode('\u00A0'.repeat(4) +'✅'+ '\u00A0'.repeat(5)));
                 score++;
                 document.getElementById('score').textContent = `Score: ${score}/20`;
             }else{
-                row.appendChild(document.createTextNode('salah!'));
+                row.appendChild(document.createTextNode('\u00A0'.repeat(4) +'❌'+ '\u00A0'.repeat(5)));
+                document.getElementById('score').textContent = `Score: ${score}/20`;
             }
             input.setAttribute('readOnly', 'true');
             
@@ -206,16 +250,19 @@ $(document).ready(function(){
             td2_2.textContent = '=';
             let td3_2 = document.createElement('td');
             td3_2.textContent = ans;
+            let td4_2 = document.createElement('td');
+            td4_2.textContent = '';
             row_2.appendChild(td_2);
             row_2.appendChild(td1_2);
             row_2.appendChild(td2_2);
             row_2.appendChild(td3_2);
-            tabel.appendChild(row_2);
+            row_2.appendChild(td4_2);
+            row.insertAdjacentElement("afterend", row_2);
         });
     };
 
     soalSum();
-    soalSubtract();
+    soalSubstract();
     soalMultiply();
     soalDivide();
 
