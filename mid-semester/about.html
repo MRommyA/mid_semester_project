@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>About Us</title>
+<link rel="icon" type="image/png" href="assets/logo.png">
 
 <style>
     body {
@@ -14,7 +15,7 @@
     }
 
     .hero {
-        height: 50vh;
+        height: 200px;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -39,14 +40,14 @@
     .section {
         max-width: 1200px;
         margin: auto;
-        padding: 50px;
+        padding: 25px;
     }
 
     .page-title {
         text-align: center;
         font-size: 2.8rem;
         color: #FF81FF;
-        margin-top: 20px;
+        margin-top: 10px;
         margin-bottom: 10px;
         text-shadow: 0 0 10px #FF81FF;
     }
@@ -123,6 +124,43 @@
         font-size: 1.05rem;
         line-height: 1.6;
     }
+
+    #jobdesk {
+        color: #51FAAA;
+        margin-bottom: 12px;
+        font-size: 35px;
+        font-weight: bold;
+    }
+
+    nav {
+    width: 50px;
+    margin: 15px auto;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+
+    background: rgba(25, 26, 70, 0.6);
+    backdrop-filter: blur(15px);
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.home {
+    display: flex;
+    gap: 40px;
+}
+
+.home a {
+    color: #d9d9ff;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.home a:hover {
+    color: white;
+}
 </style>
 </head>
 <body>
@@ -131,15 +169,19 @@
     <h1>Meet Our Developer Team</h1>
 </div>
 
+<nav>
+    <div class="home">
+        <a href="home.html">Home</a>
+    </div>
+    </nav>
+
 <div class="section">
 
     <div class="page-title">About Us</div>
     <div class="divider"></div>
 
     <p style="font-size: 18px; text-align:center; max-width:900px; margin:auto; line-height:1.7;">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat dolore labore velit numquam accusantium
-        exercitationem corporis dicta perspiciatis architecto sed ducimus at iusto, cum error veritatis libero
-        asperiores illum ipsum.
+        Kami adalah sekelompok kreator yang percaya bahwa teknologi dan seni dapat berjalan berdampingan. Setiap proyek yang kami buat selalu berangkat dari keinginan untuk menghadirkan pengalaman yang indah, ringan, dan bermakna bagi para pengguna. Bagi kami, sebuah karya digital bukan hanya tentang fungsi, tetapi tentang rasa—rasa nyaman saat digunakan, rasa puas saat melihat tampilannya, dan rasa terhubung dengan ide yang ada di baliknya.
     </p>
 
     <div class="team-grid">
@@ -151,7 +193,7 @@
             </div>
             <h2>M. Rommy Arianugraha</h2>
             <p class="npm">NPM: 5520124014</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga laborum tenetur commodi!</p>
+            <p id="jobdesk">BackEnd</p>
         </div>
 
         <!-- TEAM MEMBER 2 -->
@@ -161,7 +203,7 @@
             </div>
             <h2>Aziz Arbiansyah</h2>
             <p class="npm">NPM: 5520124004</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo ad voluptas aspernatur?</p>
+            <p id="jobdesk">FrontMan</p>
         </div>
 
         <!-- TEAM MEMBER 3 -->
@@ -171,7 +213,7 @@
             </div>
             <h2>Sultan Reyhan M</h2>
             <p class="npm">NPM: 5520121077</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore dolores velit molestias?</p>
+            <p id="jobdesk">FrontEnd</p>
         </div>
 
     </div>

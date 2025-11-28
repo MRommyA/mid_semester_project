@@ -56,6 +56,7 @@ $(document).ready(function(){
             let td4 = document.createElement('td');
             let btn = document.createElement('button');
             btn.textContent = 'Submit';
+            btn.id = 'btn';
             td4.appendChild(btn);
             let row_2 = document.createElement('tr');
             let tdt = document.createElement('td');
@@ -138,6 +139,7 @@ $(document).ready(function(){
             let td4 = document.createElement('td');
             let btn = document.createElement('button');
             btn.textContent = 'Submit';
+            btn.id = 'btn';
             td4.appendChild(btn);
             let row_2 = document.createElement('tr');
             let tdt = document.createElement('td');
@@ -165,11 +167,11 @@ $(document).ready(function(){
             row_2.removeChild(row_2.lastElementChild);
             row.removeChild(row.lastElementChild);
             if (jawaban == ans){
-                row.appendChild(document.createTextNode('benar!'));
+                row.appendChild(document.createTextNode('\u00A0'.repeat(4) +'✅'+ '\u00A0'.repeat(5)));
                 score++;
                 document.getElementById('score').textContent = `Score: ${score}/30`;
             }else{
-                row.appendChild(document.createTextNode('salah!'));
+                row.appendChild(document.createTextNode('\u00A0'.repeat(4) +'❌'+ '\u00A0'.repeat(5)));
                 document.getElementById('score').textContent = `Score: ${score}/30`;
             }
             input.setAttribute('readOnly', 'true');
